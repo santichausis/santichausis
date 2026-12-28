@@ -1,5 +1,5 @@
 {
-  "followers": 38,
+  "followers": 37,
   "known_prs": [
     "PokeAPI/pokeapi#1482",
     "PokeAPI/pokeapi#1486",
@@ -104,24 +104,24 @@
     "typesense/typesense-python#137",
     "typesense/typesense-python#138"
   ],
-  "last_emailed_week": "2026-W52",
+  "last_emailed_week": "2026-W53",
   "stars": {
-    "PokeAPI/pokeapi": 5524,
+    "PokeAPI/pokeapi": 5541,
     "Tadreeb-LMS/tadreeblms": 36,
-    "TheOdinProject/theodinproject": 4720,
+    "TheOdinProject/theodinproject": 4723,
     "TravellersMeet/travellers": 12,
-    "biomejs/biome": 26442,
-    "career-ops-hq/career-ops": 89862,
-    "electron/electron": 124443,
+    "biomejs/biome": 26603,
+    "career-ops-hq/career-ops": 91319,
+    "electron/electron": 124700,
     "freeCodeCamp/contribute": 163,
     "gea-ecobricks/ecobricks-org": 13,
-    "ghostfolio/ghostfolio": 9887,
-    "pixijs/pixijs": 49227,
-    "prisma/orm": 47833,
-    "pschlan/cron-job.org": 2202,
+    "ghostfolio/ghostfolio": 9911,
+    "pixijs/pixijs": 49386,
+    "prisma/orm": 47781,
+    "pschlan/cron-job.org": 2213,
     "shevabam/breaking-bad-quotes": 475,
-    "strapi/strapi": 73624,
-    "tcgdex/cards-database": 1241,
+    "strapi/strapi": 73666,
+    "tcgdex/cards-database": 1255,
     "typesense/typesense-python": 247
   }
 }
